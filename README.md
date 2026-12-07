@@ -27,7 +27,8 @@ React Native · Expo · Supabase Realtime (WebSockets) · rule engine in TypeScr
 
 **[maily](https://github.com/ducnguyen2211-a11y/maily)** · public · [live demo](https://ducnguyen2211-a11y.github.io/maily/demo/)
 Newsletters as a feed, not an inbox. A rule-based Python parser that turns Gmail newsletters into brand cards, keeps codes and receipts apart, and shows which senders can track opens; measured on my own labelled mail, with a clickable prototype.
-Python · Gmail API (read-only, local) · rule engine · HTML prototype
+The app is run like a product team of AI agents: [PRD](https://github.com/ducnguyen2211-a11y/maily/blob/main/docs/PRD.md) with 16 user stories and testable acceptance criteria, a ticket board, one agent per ticket, a review agent before every merge ([how I work](https://github.com/ducnguyen2211-a11y/maily/blob/main/docs/HOW-I-WORK.md) · [roadmap](https://github.com/ducnguyen2211-a11y/maily/blob/main/ROADMAP.md)).
+Python · Gmail API (read-only, local) · rule engine · HTML prototype · GitHub Projects · GitHub Actions
 
 **[AI App Development System](https://github.com/ducnguyen2211-a11y/ai-app-development-system)** · public
 The reusable system behind both apps: a playbook of rules learned from real incidents and audits, a component catalog, a project template, and the multi-agent workflow (subagents, review agents, hooks, guardrails) I build with. New apps now take weeks instead of months.
