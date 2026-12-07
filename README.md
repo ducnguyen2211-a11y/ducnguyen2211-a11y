@@ -10,7 +10,7 @@ Based in Paris
 
 ## Projects
 
-**[OmniGoat](https://apps.apple.com/gb/app/id6820090125)** · live on the App Store since November 2026 · [case study](https://github.com/ducnguyen2211-a11y/ai-app-development-system/blob/main/case-studies/omnigoat.md) · [decision log](https://github.com/ducnguyen2211-a11y/ai-app-development-system/blob/main/decisions.md)
+**[OmniGoat](https://apps.apple.com/gb/app/id6820090125)** · live on the App Store since November 2026 · [case study](https://github.com/ducnguyen2211-a11y/omnigoat-case-study) · [decision log](https://github.com/ducnguyen2211-a11y/omnigoat-case-study/blob/main/docs/DECISIONS.md)
 
 For groups of friends who play anything against each other (football, darts, EA FC, go-karting ...): log a match, the others confirm, the result lands in a shared feed with photos. Built in two months.
 
