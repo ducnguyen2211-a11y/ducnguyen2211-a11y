@@ -10,7 +10,7 @@ Started as a side project, stayed for the fun of turning a raw idea into somethi
 |---|---|---|
 | **[OmniGoat](https://apps.apple.com/gb/app/id6820090125)** | Social app for friends who play anything against each other | Live on the App Store · [case study](https://github.com/ducnguyen2211-a11y/omnigoat-case-study) |
 | **Comicate** | Chat app where every message becomes a comic panel | In testing |
-| **[maily](https://github.com/ducnguyen2211-a11y/maily)** | Newsletters as a feed, not an inbox | Public · [live demo](https://ducnguyen2211-a11y.github.io/maily/demo/) |
+| **[maily](https://omnigoat.app/maily/)** | Newsletters as a feed, not an inbox | Coming to iPhone and Android |
 | **[AI App Development System](https://github.com/ducnguyen2211-a11y/ai-app-development-system)** | The playbook, templates and workflow behind the apps | Public |
 | **[Building with AI agents](https://github.com/ducnguyen2211-a11y/building-with-ai-agents)** | My practice guide for working with AI agents | Public |
 | **[TIL: AI development](https://github.com/ducnguyen2211-a11y/til-ai)** | Short dated notes on what I learn | Public |
@@ -30,7 +30,7 @@ flowchart LR
     direction TB
     b1["+ Evals<br/>labels cross-checked by<br/>two blind agents,<br/>hit rate per field"] --- b2["+ Blind holdout set<br/>against overfitting"] --- b3["+ One worktree per agent,<br/>second model reviews<br/>before merge"] --- b4["+ Hard gates<br/>pre-commit hook,<br/>secrets scan, tests"]
   end
-  subgraph A3["App 3 · maily · public"]
+  subgraph A3["App 3 · maily · coming soon"]
     direction TB
     c1["+ PRD<br/>user stories,<br/>acceptance criteria"] --- c2["+ CI<br/>tests on every push"] --- c3["+ Evals with<br/>confidence intervals"]
   end
@@ -75,14 +75,16 @@ React Native · Expo · Supabase Realtime (WebSockets) · rule engine in TypeScr
 
 ## maily
 
-**Public, with a [live demo](https://ducnguyen2211-a11y.github.io/maily/demo/).** Newsletters as a feed, not an inbox. A rule-based Python parser that turns Gmail newsletters into brand cards, keeps codes and receipts apart, and shows which senders can track opens, with a clickable prototype. [Evaluated](https://github.com/ducnguyen2211-a11y/maily#result) on 181 fresh real emails labelled blind by three models: 86.5 % accuracy on the held-out half (95 % interval 78–92 %), still below my own 90 % bar.
+**Coming to iPhone and Android.** Newsletters as a feed, not an inbox. A rule-based Python parser that turns Gmail newsletters into brand cards, keeps codes and receipts apart, and shows which senders can track opens. Evaluated on 181 fresh real emails labelled blind by three models: 86.5 % accuracy on the held-out half (95 % interval 78–92 %), still below my own 90 % bar.
 
-Run like a product team of AI agents: [PRD](https://github.com/ducnguyen2211-a11y/maily/blob/main/docs/en/PRD.md) with 16 user stories and testable acceptance criteria, a ticket board, one agent per ticket, a review agent before every merge ([how I work](https://github.com/ducnguyen2211-a11y/maily/blob/main/docs/en/HOW-I-WORK.md) · [decisions](https://github.com/ducnguyen2211-a11y/maily/blob/main/docs/en/DECISIONS.md) · [roadmap](https://github.com/ducnguyen2211-a11y/maily/blob/main/ROADMAP.md)).
+Run like a product team of AI agents: PRD with 16 user stories and testable acceptance criteria, a ticket board, one agent per ticket, a review agent before every merge.
+
+[App page](https://omnigoat.app/maily/) · *code is private*
 
 <details>
 <summary>Stack</summary>
 
-Python · Gmail API (read-only, local) · rule engine · HTML prototype · GitHub Projects · GitHub Actions
+Python · Gmail API (on device) · rule engine · GitHub Projects · GitHub Actions
 
 </details>
 
