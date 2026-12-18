@@ -84,7 +84,7 @@ Run like a product team of AI agents: PRD with 16 user stories and testable acce
 <details>
 <summary>Stack</summary>
 
-Python · Gmail API (on device) · rule engine · GitHub Projects · GitHub Actions
+React Native · TypeScript · Gmail API · Outlook · IMAP
 
 </details>
 
