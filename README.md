@@ -10,7 +10,7 @@ Started as a side project, stayed for the fun of turning a raw idea into somethi
 |---|---|---|
 | **[OmniGoat](https://apps.apple.com/gb/app/id6820090125)** | Social app for friends who play anything against each other | Live on the App Store · [case study](https://github.com/ducnguyen2211-a11y/omnigoat-case-study) |
 | **Comicate** | Chat app where every message becomes a comic panel | In testing |
-| **[maily](https://apps.apple.com/app/id6848112332)** | Newsletters as a feed, not an inbox | Live on the App Store · [app page](https://omnigoat.app/maily/) |
+| **[maily](https://apps.apple.com/fr/app/id6848112332)** | Your emails, finally readable | Live on the App Store · [app page](https://maily.omnigoat.app/) |
 | **[AI App Development System](https://github.com/ducnguyen2211-a11y/ai-app-development-system)** | The playbook, templates and workflow behind the apps | Public |
 | **[Building with AI agents](https://github.com/ducnguyen2211-a11y/building-with-ai-agents)** | My practice guide for working with AI agents | Public |
 | **[TIL: AI development](https://github.com/ducnguyen2211-a11y/til-ai)** | Short dated notes on what I learn | Public |
@@ -75,11 +75,11 @@ React Native · Expo · Supabase Realtime (WebSockets) · rule engine in TypeScr
 
 ## maily
 
-**Live on the App Store.** Your emails, finally readable. Parcels, codes, trips and newsletters become cards, sorted by fixed rules right on your phone. The Python parser behind the rules was evaluated on 181 fresh real emails labelled blind by three models: 86.5 % accuracy on the held-out half (95 % interval 78–92 %), still below my own 90 % bar.
+**Live on the App Store.** Your emails, finally readable. Parcels, codes, trips and newsletters become cards, sorted by fixed rules right on your phone. The Python parser behind the rules was evaluated on 181 fresh real emails labelled blind by three models: 83.7 % accuracy on the held-out half (95 % interval 74.5–90.0 %), still below my own 90 % bar.
 
 Run like a product team of AI agents: PRD with 16 user stories and testable acceptance criteria, a ticket board, one agent per ticket, a review agent before every merge.
 
-[App Store](https://apps.apple.com/app/id6848112332) · [app page](https://omnigoat.app/maily/) · *code is private*
+[App Store](https://apps.apple.com/fr/app/id6848112332) · [app page](https://maily.omnigoat.app/) · *code is private*
 
 <details>
 <summary>Stack</summary>
