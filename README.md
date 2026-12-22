@@ -75,7 +75,7 @@ React Native · Expo · Supabase Realtime (WebSockets) · rule engine in TypeScr
 
 ## maily
 
-**Live on the App Store.** Newsletters as a feed, not an inbox. A rule-based Python parser that turns Gmail newsletters into brand cards, keeps codes and receipts apart, and shows which senders can track opens. Evaluated on 181 fresh real emails labelled blind by three models: 86.5 % accuracy on the held-out half (95 % interval 78–92 %), still below my own 90 % bar.
+**Live on the App Store.** Your emails, finally readable. Parcels, codes, trips and newsletters become cards, sorted by fixed rules right on your phone. The Python parser behind the rules was evaluated on 181 fresh real emails labelled blind by three models: 86.5 % accuracy on the held-out half (95 % interval 78–92 %), still below my own 90 % bar.
 
 Run like a product team of AI agents: PRD with 16 user stories and testable acceptance criteria, a ticket board, one agent per ticket, a review agent before every merge.
 
