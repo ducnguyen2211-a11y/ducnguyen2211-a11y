@@ -84,7 +84,7 @@ Run like a product team of AI agents: PRD with 16 user stories and testable acce
 <details>
 <summary>Stack</summary>
 
-React Native · TypeScript · Gmail API · Outlook · IMAP
+React Native · TypeScript · IMAP · Microsoft Graph · SQLite
 
 </details>
 
